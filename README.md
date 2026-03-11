@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+My name is Varun Jindal. I am a Software Engineering student, joined UM in October of 2025.
 <!--
 **Varun-J29/Varun-J29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
